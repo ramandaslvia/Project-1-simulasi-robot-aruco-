@@ -43,11 +43,7 @@ dengan tundaan perintah 0,2 detik, dipercepat 8x. Cara merekam video Gazebo yang
 
 ## Hasil pengujian di Gazebo
 
-![Video Simulasi Gazebo](
-
-https://github.com/user-attachments/assets/bdd8b1d2-2b39-4d4c-8efa-057370f8e82e
-
-)
+![Video Simulasi Gazebo](https://github.com/user-attachments/assets/bdd8b1d2-2b39-4d4c-8efa-057370f8e82e)
 
 Tangkapan layar otomatis dari kontroler saat robot tepat di samping balok:
 
