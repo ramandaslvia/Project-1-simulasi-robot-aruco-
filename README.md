@@ -37,9 +37,9 @@ dengan tundaan perintah 0,2 detik, dipercepat 8x. Cara merekam video Gazebo yang
 |---|---|
 | ![Celah](docs/images/fig_celah.png) | ![Arsitektur](docs/images/fig_arsitektur.png) |
 
-| Alur kontroler | RViz saat finis |
-|---|---|
-| ![Alur](docs/images/fig_alur.png) | ![RViz](docs/images/fig_rviz.png) |
+| Alur kontroler |
+|---|
+| ![Alur](docs/images/fig_alur.png) 
 
 ## Hasil pengujian di Gazebo
 
@@ -47,7 +47,8 @@ Video Simulasi Gazebo
 
 https://github.com/user-attachments/assets/d8b0ffcf-3e02-4f29-8630-5d2b6261897a
 
-
+RViz saat finis
+![RViz](docs/images/fig_rviz.png) 
 
 Tangkapan layar otomatis dari kontroler saat robot tepat di samping balok:
 
