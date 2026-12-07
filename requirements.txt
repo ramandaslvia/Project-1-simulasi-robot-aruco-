@@ -1,0 +1,3 @@
+# Dipasang lewat apt di Ubuntu 24.04 (disarankan): sudo apt install python3-opencv python3-numpy
+numpy
+opencv-python
