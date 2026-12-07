@@ -41,6 +41,13 @@ dengan tundaan perintah 0,2 detik, dipercepat 8x. Cara merekam video Gazebo yang
 |---|---|
 | ![Alur](docs/images/fig_alur.png) | ![RViz](docs/images/fig_rviz.png) |
 
+## Hasil pengujian di Gazebo
+
+Tangkapan layar otomatis dari kontroler saat robot tepat di samping balok:
+
+![Di samping balok biru (LED biru menyala)](docs/images/hasil_balok_biru.png)
+![Di samping balok hijau (LED hijau menyala)](docs/images/hasil_balok_hijau.png)
+
 Penjelasan lengkap (lapangan, robot, cara kerja, hasil, pemecahan masalah): [`docs/PENJELASAN_DETAIL.md`](docs/PENJELASAN_DETAIL.md).
 Laporan: [`docs/Laporan_Simulasi_Robot_ArUco.docx`](docs/Laporan_Simulasi_Robot_ArUco.docx).
 
@@ -56,7 +63,7 @@ Laporan: [`docs/Laporan_Simulasi_Robot_ArUco.docx`](docs/Laporan_Simulasi_Robot_
 Skrip memakai folder `~/sim_track`, jadi kloning ke sana:
 
 ```bash
-git clone https://github.com/<username>/simulasi-robot-aruco.git ~/sim_track
+git clone https://github.com/<ramandaslvia>/simulasi-robot-aruco.git ~/sim_track
 ```
 
 Letakkan URDF dan mesh robot sendiri (tidak disertakan) di `urdf/robot_original.urdf` dan `meshes/`.
