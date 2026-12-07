@@ -47,7 +47,8 @@ Video Simulasi Gazebo
 
 https://github.com/user-attachments/assets/d8b0ffcf-3e02-4f29-8630-5d2b6261897a
 
-RViz saat finis
+RViz saat finish
+
 ![RViz](docs/images/fig_rviz.png) 
 
 Tangkapan layar otomatis dari kontroler saat robot tepat di samping balok:
