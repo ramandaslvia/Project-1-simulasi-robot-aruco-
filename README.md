@@ -55,7 +55,7 @@ Tangkapan layar otomatis dari kontroler saat robot tepat di samping balok:
 ![Di samping balok hijau (LED hijau menyala)](docs/images/hasil_balok_hijau.png)
 
 Penjelasan lengkap (lapangan, robot, cara kerja, hasil, pemecahan masalah): [`docs/PENJELASAN_DETAIL.md`](docs/PENJELASAN_DETAIL.md).
-Laporan: [`docs/Laporan_Simulasi_Robot_ArUco.docx`](docs/4222411057_Selvia Ramanda_Laporan Simulasi Gazebo.pdf).
+Laporan: [`docs/4222411057_Selvia Ramanda_Laporan Simulasi Gazebo.pdf`](docs/4222411057_Selvia Ramanda_Laporan Simulasi Gazebo.pdf).
 
 ## Persyaratan
 
